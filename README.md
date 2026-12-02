@@ -5,7 +5,7 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-660%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-666%20hrs%2055%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-7%20hrs%2017%20mins-blue?style=flat)
 
@@ -24,21 +24,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                871 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
-🌆 Daytime                1647 commits        ██████░░░░░░░░░░░░░░░░░░░   24.09 % 
-🌃 Evening                2158 commits        ████████░░░░░░░░░░░░░░░░░   31.56 % 
-🌙 Night                  2162 commits        ████████░░░░░░░░░░░░░░░░░   31.62 % 
+🌞 Morning                873 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+🌆 Daytime                1648 commits        ██████░░░░░░░░░░░░░░░░░░░   24.07 % 
+🌃 Evening                2160 commits        ████████░░░░░░░░░░░░░░░░░   31.55 % 
+🌙 Night                  2165 commits        ████████░░░░░░░░░░░░░░░░░   31.62 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1081 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
-Tuesday                  1324 commits        █████░░░░░░░░░░░░░░░░░░░░   19.36 % 
-Wednesday                869 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.71 % 
-Thursday                 943 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Friday                   888 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
-Saturday                 796 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
-Sunday                   937 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.70 % 
+Monday                   1081 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Tuesday                  1325 commits        █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+Wednesday                871 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.72 % 
+Thursday                 945 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+Friday                   891 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
+Saturday                 796 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
+Sunday                   937 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
 ```
 
 
@@ -48,22 +48,16 @@ Sunday                   937 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Recife
 
 💬 Programming Languages: 
-Java                     1 hr 27 mins        ██████████████████░░░░░░░   73.84 % 
-Markdown                 16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
-XML                      13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
+Markdown                 7 hrs 27 mins       █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zed                      1 hr 42 mins        ██████████████████████░░░   86.01 % 
-Obsidian                 16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
+Obsidian                 7 hrs 27 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-sara-emprega             1 hr 39 mins        █████████████████████░░░░   83.38 % 
-estudos                  16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
-Unknown Project          3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+estudos                  7 hrs 27 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    1 hr 58 mins        █████████████████████████   100.00 % 
+Linux                    7 hrs 27 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -77,7 +71,7 @@ No AI Coding Activity Tracked This Week
 ![Lines of Code chart](https://raw.githubusercontent.com/Davyusow/Davyusow/main/assets/bar_graph.png)
 
 
- Last Updated on 22/11/2026 17:49:03 UTC
+ Last Updated on 02/12/2026 07:56:41 UTC
 <!--END_SECTION:waka-->
 
 ---
