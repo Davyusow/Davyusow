@@ -48,16 +48,16 @@ Sunday                   942 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Recife
 
 💬 Programming Languages: 
-Markdown                 2 hrs 42 mins       █████████████████████████   100.00 % 
+Markdown                 1 hr 49 mins        █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Obsidian                 2 hrs 42 mins       █████████████████████████   100.00 % 
+Obsidian                 1 hr 49 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-estudos                  2 hrs 42 mins       █████████████████████████   100.00 % 
+estudos                  1 hr 49 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 42 mins       █████████████████████████   100.00 % 
+Linux                    1 hr 49 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -71,7 +71,7 @@ No AI Coding Activity Tracked This Week
 ![Lines of Code chart](https://raw.githubusercontent.com/Davyusow/Davyusow/main/assets/bar_graph.png)
 
 
- Last Updated on 04/12/2026 19:01:59 UTC
+ Last Updated on 05/12/2026 18:47:53 UTC
 <!--END_SECTION:waka-->
 
 ---
