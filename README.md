@@ -48,19 +48,18 @@ Sunday                   1335 commits        ███░░░░░░░░�
 🕑︎ Time Zone: America/Recife
 
 💬 Programming Languages: 
-Java                     3 hrs 40 mins       ██████████████████████░░░   89.23 % 
-SQL                      20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
-YAML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
-XML                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Java                     2 hrs 47 mins       ██████████████████████░░░   89.25 % 
+SQL                      18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 
 🔥 Editors: 
-Zed                      4 hrs 7 mins        █████████████████████████   100.00 % 
+Zed                      3 hrs 7 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-sara-emprega             4 hrs 7 mins        █████████████████████████   100.00 % 
+sara-emprega             3 hrs 7 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    4 hrs 7 mins        █████████████████████████   100.00 % 
+Linux                    3 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -74,7 +73,7 @@ No AI Coding Activity Tracked This Week
 ![Lines of Code chart](https://raw.githubusercontent.com/Davyusow/Davyusow/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 17:34:28 UTC
+ Last Updated on 23/12/2026 17:15:18 UTC
 <!--END_SECTION:waka-->
 
 ---
