@@ -48,18 +48,16 @@ Sunday                   1335 commits        ███░░░░░░░░�
 🕑︎ Time Zone: America/Recife
 
 💬 Programming Languages: 
-Java                     1 hr 19 mins        ██████████████████████░░░   86.16 % 
-SQL                      11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Zed                      1 hr 32 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-sara-emprega             1 hr 32 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    1 hr 32 mins        █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
@@ -73,7 +71,7 @@ No AI Coding Activity Tracked This Week
 ![Lines of Code chart](https://raw.githubusercontent.com/Davyusow/Davyusow/main/assets/bar_graph.png)
 
 
- Last Updated on 24/12/2026 17:16:01 UTC
+ Last Updated on 25/12/2026 17:15:33 UTC
 <!--END_SECTION:waka-->
 
 ---
